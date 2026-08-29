@@ -11,3 +11,7 @@ public class App
         System.out.println( "Hello World!" );
     }
 }
+// Contribución de RDTmc
+    public static String saludo() {
+        return "¡Hola desde el PR cruzado!";
+    }
